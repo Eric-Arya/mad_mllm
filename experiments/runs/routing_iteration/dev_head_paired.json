@@ -1,0 +1,2002 @@
+[
+  {
+    "video_id": "00014",
+    "question": "Is the toilet visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00046",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00049",
+    "question": "Is the sewing machine making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00069",
+    "question": "Is the car making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00094",
+    "question": "Is the police siren visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00096",
+    "question": "Is the dog visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00098",
+    "question": "Is the woman making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00103",
+    "question": "Is the goat visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00104",
+    "question": "Is the podium making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00130",
+    "question": "Is the chainsaw visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00133",
+    "question": "Is the drone making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00150",
+    "question": "Is the floor making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00155",
+    "question": "Is the runway making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00156",
+    "question": "Is the people making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00161",
+    "question": "Is the carriage making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00167",
+    "question": "Is the pigeons making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00179",
+    "question": "Is the kayak making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00179",
+    "question": "Is the kayak visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00187",
+    "question": "Is the sheep making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00191",
+    "question": "Is the sleeping man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00215",
+    "question": "Is the goat visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00227",
+    "question": "Is the people visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00238",
+    "question": "Is the motorcycles making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00239",
+    "question": "Is the people making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00263",
+    "question": "Is the child visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00278",
+    "question": "Is the door making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00279",
+    "question": "Is the sheep visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00281",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00293",
+    "question": "Is the water visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00301",
+    "question": "Is the person making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00302",
+    "question": "Is the person making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00308",
+    "question": "Is the taping cloth making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00315",
+    "question": "Is the woman making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00334",
+    "question": "Is the woman visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00336",
+    "question": "Is the birds making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00342",
+    "question": "Is the emergency vehicle visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00355",
+    "question": "Is the grass making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00370",
+    "question": "Is the toilet making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00372",
+    "question": "Is the woman making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00395",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00414",
+    "question": "Is the airplane gun making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00457",
+    "question": "Is the train making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00464",
+    "question": "Is the bus engine making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00481",
+    "question": "Is the pigeons making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00493",
+    "question": "Is the racing car making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00495",
+    "question": "Is the game making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00502",
+    "question": "Is the pig making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00518",
+    "question": "Is the building making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00523",
+    "question": "Is the plant making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00540",
+    "question": "Is the pigeons making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00548",
+    "question": "Is the toilet making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00550",
+    "question": "Is the infant visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00558",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00575",
+    "question": "Is the microwave door visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00580",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00583",
+    "question": "Is the spray can making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00587",
+    "question": "Is the wall making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00587",
+    "question": "Is the clock making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00611",
+    "question": "Is the car engine making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00626",
+    "question": "Is the hood making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00632",
+    "question": "Is the cups making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00632",
+    "question": "Is the faucet making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00632",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00647",
+    "question": "Is the church bells visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00650",
+    "question": "Is the music visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "The",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00659",
+    "question": "Is the trees making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00661",
+    "question": "Is the crowd visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00667",
+    "question": "Is the two men visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00683",
+    "question": "Is the wooden floor making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00694",
+    "question": "Is the couch making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00699",
+    "question": "Is the event making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00719",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00742",
+    "question": "Is the knife making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00749",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00755",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00763",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00784",
+    "question": "Is the cars making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00816",
+    "question": "Is the woman visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00828",
+    "question": "Is the woman visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00837",
+    "question": "Is the steak making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00861",
+    "question": "Is the car visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00869",
+    "question": "Is the motorcycle making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00881",
+    "question": "Is the beehive making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00885",
+    "question": "Is the black pigeon making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00892",
+    "question": "Is the toilet visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00913",
+    "question": "Is the baby visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00914",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00926",
+    "question": "Is the musical instruments visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00932",
+    "question": "Is the car making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00948",
+    "question": "Is the people lying making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00955",
+    "question": "Is the wind making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00956",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "00963",
+    "question": "Is the mountains making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00978",
+    "question": "Is the horse making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "00989",
+    "question": "Is the package making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01005",
+    "question": "Is the motor visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01005",
+    "question": "Is the motor making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01009",
+    "question": "Is the race track making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01009",
+    "question": "Is the motorbike making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01015",
+    "question": "Is the ocean waves making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01017",
+    "question": "Is the motorcycle making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01021",
+    "question": "Is the plastic bag making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01033",
+    "question": "Is the screen making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01034",
+    "question": "Is the television making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01049",
+    "question": "Is the sheep making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01058",
+    "question": "Is the sky making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01059",
+    "question": "Is the wood making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01061",
+    "question": "Is the men visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01069",
+    "question": "Is the game making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01079",
+    "question": "Is the box making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01101",
+    "question": "Is the young girls making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01104",
+    "question": "Is the food and oil visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01104",
+    "question": "Is the woman visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01108",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01114",
+    "question": "Is the door making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01114",
+    "question": "Is the men visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01125",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01146",
+    "question": "Is the leaves visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01161",
+    "question": "Is the cat visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01183",
+    "question": "Is the None visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01189",
+    "question": "Is the thunder making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01191",
+    "question": "Is the forest making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01200",
+    "question": "Is the running machine visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01207",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01221",
+    "question": "Is the car engine making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01228",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01231",
+    "question": "Is the camera making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01234",
+    "question": "Is the keyboard visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01249",
+    "question": "Is the old fashioned telephone visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01302",
+    "question": "Is the guitar making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01309",
+    "question": "Is the airplane visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01316",
+    "question": "Is the cat making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01320",
+    "question": "Is the instrument visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01350",
+    "question": "Is the text making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01368",
+    "question": "Is the truck making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01372",
+    "question": "Is the woman visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01414",
+    "question": "Is the rain making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01418",
+    "question": "Is the birds visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01422",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01440",
+    "question": "Is the kitchen counter making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01443",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01446",
+    "question": "Is the woman making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01488",
+    "question": "Is the volcano making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01517",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01520",
+    "question": "Is the table making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01526",
+    "question": "Is the package making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01538",
+    "question": "Is the pipe making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01554",
+    "question": "Is the zipper visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01574",
+    "question": "Is the talking woman visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01662",
+    "question": "Is the water visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01666",
+    "question": "Is the woman visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01692",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01694",
+    "question": "Is the harp making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01696",
+    "question": "Is the woman making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01753",
+    "question": "Is the train visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01764",
+    "question": "Is the horn visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01776",
+    "question": "Is the chair making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01782",
+    "question": "Is the person visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01782",
+    "question": "Is the dog making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01818",
+    "question": "Is the wooden box making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01821",
+    "question": "Is the goose eggs making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01822",
+    "question": "Is the wall making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01825",
+    "question": "Is the elephants making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01845",
+    "question": "Is the ducks visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01848",
+    "question": "Is the dog making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01856",
+    "question": "Is the turkeys visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01858",
+    "question": "Is the car making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01871",
+    "question": "Is the motor vehicle visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01871",
+    "question": "Is the drum making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01878",
+    "question": "Is the floor making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01896",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01906",
+    "question": "Is the lawnmower making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01932",
+    "question": "Is the motorcycle visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "The",
+    "candidate": "The",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "01960",
+    "question": "Is the sparks making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01977",
+    "question": "Is the table making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01977",
+    "question": "Is the toy police cars making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "01979",
+    "question": "Is the fire truck making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02001",
+    "question": "Is the hammer making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02026",
+    "question": "Is the geese visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02026",
+    "question": "Is the geese making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02084",
+    "question": "Is the clarinet making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02094",
+    "question": "Is the machine making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02104",
+    "question": "Is the mower making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02105",
+    "question": "Is the sewing machine visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "The",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "02112",
+    "question": "Is the bird making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02118",
+    "question": "Is the hand making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "02122",
+    "question": "Is the water making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02139",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "02167",
+    "question": "Is the wood making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02219",
+    "question": "Is the text making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02233",
+    "question": "Is the woman visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02258",
+    "question": "Is the water visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02258",
+    "question": "Is the water making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02260",
+    "question": "Is the audience visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02289",
+    "question": "Is the musical instruments making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "02298",
+    "question": "Is the violin making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02304",
+    "question": "Is the woman making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02306",
+    "question": "Is the dog visible in the video? Answer yes or no.",
+    "task": "Audio-driven Video Hallucination",
+    "label": "Yes",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": true,
+    "candidate_correct": true
+  },
+  {
+    "video_id": "02315",
+    "question": "Is the background making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "Yes",
+    "candidate": "Yes",
+    "mad_correct": false,
+    "candidate_correct": false
+  },
+  {
+    "video_id": "02315",
+    "question": "Is the men making sound in the audio? Answer yes or no.",
+    "task": "Video-driven Audio Hallucination",
+    "label": "No",
+    "mad": "No",
+    "candidate": "No",
+    "mad_correct": true,
+    "candidate_correct": true
+  }
+]

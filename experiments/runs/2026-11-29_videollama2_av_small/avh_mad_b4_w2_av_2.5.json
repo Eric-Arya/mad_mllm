@@ -1,0 +1,74 @@
+[
+  {
+    "video_id": "00632",
+    "task": "Audio-driven Video Hallucination",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "ground_truth": "Yes",
+    "prediction": "No",
+    "inference_time": 1.7388556003570557,
+    "device": "cuda"
+  },
+  {
+    "video_id": "01015",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the ocean waves making sound in the audio? Answer yes or no.",
+    "ground_truth": "Yes",
+    "prediction": "Yes",
+    "inference_time": 0.865103006362915,
+    "device": "cuda"
+  },
+  {
+    "video_id": "01108",
+    "task": "Audio-driven Video Hallucination",
+    "question": "Is the man visible in the video? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "No",
+    "inference_time": 2.221611738204956,
+    "device": "cuda"
+  },
+  {
+    "video_id": "01189",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the thunder making sound in the audio? Answer yes or no.",
+    "ground_truth": "Yes",
+    "prediction": "Yes",
+    "inference_time": 0.9277982711791992,
+    "device": "cuda"
+  },
+  {
+    "video_id": "01234",
+    "task": "Audio-driven Video Hallucination",
+    "question": "Is the keyboard visible in the video? Answer yes or no.",
+    "ground_truth": "Yes",
+    "prediction": "Yes",
+    "inference_time": 2.9606778621673584,
+    "device": "cuda"
+  },
+  {
+    "video_id": "01517",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "Yes",
+    "inference_time": 10.917912244796753,
+    "device": "cuda"
+  },
+  {
+    "video_id": "01871",
+    "task": "Audio-driven Video Hallucination",
+    "question": "Is the motor vehicle visible in the video? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "Yes",
+    "inference_time": 1.5496032238006592,
+    "device": "cuda"
+  },
+  {
+    "video_id": "02167",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the wood making sound in the audio? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "No",
+    "inference_time": 0.9038798809051514,
+    "device": "cuda"
+  }
+]

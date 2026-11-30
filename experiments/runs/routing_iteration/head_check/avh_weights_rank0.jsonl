@@ -1,0 +1,8 @@
+{"question": "Is the mower making sound in the audio?", "head_scores": [1.0420336723327637], "routed_video": false, "generated_tokens": 1}
+{"question": "Is the package making sound in the audio?", "head_scores": [1.0414986610412598], "routed_video": false, "generated_tokens": 1}
+{"question": "Is the game making sound in the audio?", "head_scores": [1.0260237455368042], "routed_video": false, "generated_tokens": 1}
+{"question": "Is the trees making sound in the audio?", "head_scores": [1.0679575204849243], "routed_video": true, "generated_tokens": 1}
+{"question": "Is the cups making sound in the audio?", "head_scores": [1.0137133598327637], "routed_video": false, "generated_tokens": 1}
+{"question": "Is the woman visible in the video?", "head_scores": [1.0004005432128906], "routed_video": false, "generated_tokens": 1}
+{"question": "Is the man making sound in the audio?", "head_scores": [1.0854485034942627], "routed_video": true, "generated_tokens": 1}
+{"question": "Is the text making sound in the audio?", "head_scores": [1.0871976613998413], "routed_video": true, "generated_tokens": 1}

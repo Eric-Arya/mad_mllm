@@ -1,0 +1,19 @@
+{
+  "task_scores": {
+    "Audio-driven Video Hallucination": {
+      "accuracy": 0.7121212121212122,
+      "total_samples": 66,
+      "correct_predictions": 47
+    },
+    "Video-driven Audio Hallucination": {
+      "accuracy": 0.6492537313432836,
+      "total_samples": 134,
+      "correct_predictions": 87
+    }
+  },
+  "overall": {
+    "accuracy": 0.67,
+    "total_samples": 200,
+    "correct_predictions": 134
+  }
+}

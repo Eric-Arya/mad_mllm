@@ -1,0 +1,25 @@
+{
+  "input_file": "/workspace/xcy/mad/modality_adaptive_decoding_chung/experiments/runs/2026-11-29_videollama2_av_small/cmm_baseline_av.json",
+  "overall": {
+    "accuracy": 0.7041666666666667,
+    "correct": 169,
+    "total": 240
+  },
+  "per_subcategory": {
+    "overrely_audio_ignore_visual": {
+      "accuracy": 0.8,
+      "correct": 64,
+      "total": 80
+    },
+    "overrely_language_ignore_visual": {
+      "accuracy": 0.675,
+      "correct": 54,
+      "total": 80
+    },
+    "overrely_visual_ignore_audio": {
+      "accuracy": 0.6375,
+      "correct": 51,
+      "total": 80
+    }
+  }
+}

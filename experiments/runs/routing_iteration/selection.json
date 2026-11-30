@@ -1,0 +1,10 @@
+{
+  "method": "route",
+  "correct": {
+    "single": 144,
+    "prior_contrast": 120,
+    "opposite_contrast": 108,
+    "route": 152,
+    "relative": 135
+  }
+}

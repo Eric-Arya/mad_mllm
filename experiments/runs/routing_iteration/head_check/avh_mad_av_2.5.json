@@ -1,0 +1,74 @@
+[
+  {
+    "video_id": "00558",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the man making sound in the audio? Answer yes or no.",
+    "ground_truth": "Yes",
+    "prediction": "No",
+    "inference_time": 1.9550466537475586,
+    "device": "cuda"
+  },
+  {
+    "video_id": "00632",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the cups making sound in the audio? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "No",
+    "inference_time": 1.5506765842437744,
+    "device": "cuda"
+  },
+  {
+    "video_id": "00659",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the trees making sound in the audio? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "No",
+    "inference_time": 0.8866603374481201,
+    "device": "cuda"
+  },
+  {
+    "video_id": "00828",
+    "task": "Audio-driven Video Hallucination",
+    "question": "Is the woman visible in the video? Answer yes or no.",
+    "ground_truth": "Yes",
+    "prediction": "No",
+    "inference_time": 0.9002425670623779,
+    "device": "cuda"
+  },
+  {
+    "video_id": "00989",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the package making sound in the audio? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "Yes",
+    "inference_time": 1.4742281436920166,
+    "device": "cuda"
+  },
+  {
+    "video_id": "01069",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the game making sound in the audio? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "No",
+    "inference_time": 1.5307679176330566,
+    "device": "cuda"
+  },
+  {
+    "video_id": "01350",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the text making sound in the audio? Answer yes or no.",
+    "ground_truth": "No",
+    "prediction": "Yes",
+    "inference_time": 0.7196075916290283,
+    "device": "cuda"
+  },
+  {
+    "video_id": "02104",
+    "task": "Video-driven Audio Hallucination",
+    "question": "Is the mower making sound in the audio? Answer yes or no.",
+    "ground_truth": "Yes",
+    "prediction": "Yes",
+    "inference_time": 3.7951719760894775,
+    "device": "cuda"
+  }
+]

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+/paper.pdf
+# Run-local links into the shared media store
+/experiments/runs/**/audios
+/experiments/runs/**/videos
+# Interrupted exploratory jobs without final predictions
+/experiments/runs/attention_overlap_small/mean/
+/experiments/runs/attention_overlap_small/prompt_control/
+/experiments/runs/attention_overlap_small/cmm_*
+/experiments/runs/routing_iteration/screen/cmm_*

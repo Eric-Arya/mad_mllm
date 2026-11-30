@@ -1,0 +1,50 @@
+[
+  {
+    "video_id": "02104",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the mower making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00989",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the package making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01069",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the game making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00659",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the trees making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00632",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the cups making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00828",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the woman visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00558",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01350",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the text making sound in the audio?",
+    "label": "No"
+  }
+]

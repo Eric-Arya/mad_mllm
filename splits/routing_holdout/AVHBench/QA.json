@@ -1,0 +1,1202 @@
+[
+  {
+    "video_id": "02060",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the street making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00019",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the wind visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01892",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the characters visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01077",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the cup making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01077",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the cup visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01647",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the ocean making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00175",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the woman visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00485",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00324",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the music source visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "02241",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the fork making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01023",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the plant making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01190",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the lightning making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00107",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wood making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01424",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the bell visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00940",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the jungle making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00653",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the spoon making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00628",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the game making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02270",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the table making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01444",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the building making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00427",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the trash can making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00291",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00207",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the digital mark making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01238",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01545",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the machine visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01817",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the talking man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "02202",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the floor making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02202",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the dog visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02299",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the television making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01047",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the instrument visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01972",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the uncle making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01972",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the chair making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00977",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the orchestra making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00977",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the female singer visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01025",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the roof making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00041",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the dog making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00535",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00471",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the bus making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00471",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the street making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01348",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "02236",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wind chime making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01428",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the tree making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01505",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00539",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the pressure washer making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00251",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the bees making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01102",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01102",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the crowd visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00509",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the building making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01436",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the sofa making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00247",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the cardboard box making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00018",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the leaf making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00844",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the engine making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00258",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the tower making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00258",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the cage making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01524",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the machine visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01524",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00463",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the crowd making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01592",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the desk making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01173",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the airplane making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01036",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the boat making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00332",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the couch making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01099",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the photo of woman making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01099",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00807",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the engine visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02212",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the birds visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00023",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00023",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the music source visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01127",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the woman visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00788",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the drum visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01900",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the woman visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01701",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the crowd making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02206",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the leopard making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00117",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the compressed air making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00117",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00964",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the mountains making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00219",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01097",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the cat visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01083",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the vacuum visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01703",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the wind visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00193",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the boat engine making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00193",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the boat making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00799",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the infant making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00272",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the dogs visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01456",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wiper making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02310",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the woman visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01533",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the clock visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00970",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the tree making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01148",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the insects visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "02325",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the person making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00728",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the crowd of people making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01964",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the shed making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00891",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00891",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the street making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00093",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the sewing machine making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00093",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the table making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01880",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the music source visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01781",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00383",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the steam engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00383",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the train engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00430",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the table making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00254",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the car making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00254",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "02175",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the plastic bag making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01552",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the old man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02078",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the stage making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02000",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the room making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00874",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the pipe making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02154",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the crowd making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00451",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01330",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02327",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the train visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00174",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the crowd visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01645",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the clock visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00431",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the table making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01636",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the glass door visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01718",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the hat making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00732",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02243",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the sword making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00916",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the kitchen making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02221",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the sewing machine visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "02210",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the men visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01361",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the water visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00003",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the microphone making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "02146",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the eyeshadow brush making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00777",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the machine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01118",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the white van making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01126",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wooden table making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00544",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the boat making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00202",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the grass making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00745",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the stove making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01854",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the vacuum cleaner making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01990",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the guitar making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02272",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the tree making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "00996",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the train visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "01277",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the car engine visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00884",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the shelf making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01556",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the computer screen making sound in the audio?",
+    "label": "No"
+  },
+  {
+    "video_id": "01556",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00521",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the ducks making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00323",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02326",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the band making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00849",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the pencil making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00849",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01269",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the keyboard visible in the video?",
+    "label": "No"
+  },
+  {
+    "video_id": "00698",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the sprayer making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01710",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the horse making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00797",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the faucet visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01240",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02024",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the truck visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01095",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the door making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00675",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the aircraft engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02204",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the baby visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00696",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the pigeon making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00564",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the pot visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00950",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the whistling person visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00524",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the insect making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00340",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the car visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00717",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the car making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01334",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00783",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the baby making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02220",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the machine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00407",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the toy helicopter visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01916",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the truck making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00656",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the helicopter making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01732",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the liquid visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00843",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01804",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the glass visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00654",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the motor boat visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00149",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the toilet making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01770",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the car making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00519",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the person visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00039",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the steam engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00075",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the insects visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01498",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the horse making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02296",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the birds making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00847",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the horse making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00129",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00010",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the engine visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01794",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01442",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the coin making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02020",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the fire alarm making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00688",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the man visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01786",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the drum making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01750",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00503",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the clock visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00499",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the dog making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00052",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the man making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01904",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the blue bottle visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00831",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the fire making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02200",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the person visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00833",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the dishes visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00987",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the river stream visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01155",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the water making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01622",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the bees visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00060",
+    "task": "Audio-driven Video Hallucination",
+    "text": "Is the explosion source visible in the video?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00687",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the children making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "02090",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the wind making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01116",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the large truck's engine making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01756",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "01496",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the lion making sound in the audio?",
+    "label": "Yes"
+  },
+  {
+    "video_id": "00234",
+    "task": "Video-driven Audio Hallucination",
+    "text": "Is the woman making sound in the audio?",
+    "label": "Yes"
+  }
+]

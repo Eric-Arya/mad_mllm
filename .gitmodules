@@ -1,0 +1,3 @@
+[submodule "upstream/MAD"]
+	path = upstream/MAD
+	url = https://github.com/top-yun/MAD.git

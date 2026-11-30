@@ -1,0 +1,11 @@
+Input file: /workspace/xcy/mad/modality_adaptive_decoding_chung/experiments/runs/2026-11-29_videollama2_av_small/cmm_mad_av_2.5.json
+Total samples: 240
+Total correct: 191
+Overall accuracy: 79.58%
+
+Per-subcategory accuracy:
+  overrely_audio_ignore_visual: 83.75% (67/80)
+  overrely_language_ignore_visual: 81.25% (65/80)
+  overrely_visual_ignore_audio: 73.75% (59/80)
+
+Saved scores to /workspace/xcy/mad/modality_adaptive_decoding_chung/experiments/runs/2026-11-29_videollama2_av_small/cmm_mad_scores.json

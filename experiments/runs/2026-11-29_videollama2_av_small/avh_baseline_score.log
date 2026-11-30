@@ -1,0 +1,20 @@
+Loading results from: /workspace/xcy/mad/modality_adaptive_decoding_chung/experiments/runs/2026-11-29_videollama2_av_small/avh_baseline_av.json
+Loaded 200 evaluation results
+
+================================================================================
+DETAILED EVALUATION RESULTS
+================================================================================
+
+Task: Audio-driven Video Hallucination
+--------------------------------------------------
+Accuracy: 0.7424 (49/66)
+
+Task: Video-driven Audio Hallucination
+--------------------------------------------------
+Accuracy: 0.7164 (96/134)
+
+================================================================================
+OVERALL ACCURACY: 0.7250 (145/200)
+================================================================================
+
+Detailed scores saved to: /workspace/xcy/mad/modality_adaptive_decoding_chung/experiments/runs/2026-11-29_videollama2_av_small/avh_baseline_scores.json
