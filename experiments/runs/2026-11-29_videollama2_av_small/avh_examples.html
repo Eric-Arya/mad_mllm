@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AVHBench Baseline 与原始 MAD 问答案例</title>
+<style>
+body { margin: 2rem auto; padding: 0 1rem; max-width: 60rem; font: 16px/1.6 system-ui, sans-serif; color: #203045; }
+h1, h2, h3 { line-height: 1.25; }
+section { margin-top: 2rem; }
+article { padding: 0 0 1rem; border-bottom: 1px solid #d4dce5; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .45rem .6rem; text-align: left; vertical-align: top; border-bottom: 1px solid #d4dce5; }
+thead { background: #edf2f7; }
+pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+details { margin-top: .6rem; }
+details pre { margin-top: .35rem; }
+summary { cursor: pointer; }
+.verdict { display: block; color: #46576b; font-size: .875rem; }
+a { color: #155a8a; }
+</style>
+</head>
+<body><main>
+<h1>AVHBench Baseline 与原始 MAD 问答案例</h1>
+<p>从 VideoLLaMA2.1-7B-AV 的 AVHBench 开发集 200 题中选出 8 题，覆盖 MAD 改对、改错及两者结果一致的情况。两个方法接收同一条样本的音视频，表中保留各自的英文答题指令和原始输出。</p>
+<p>表中展示 chat template 包装前的输入。Baseline 使用音视频联合输入，生成上限为 2,048 tokens。原始 MAD 以 γ=2.5 结合四个分支，生成上限为 1 token。表中展示 MAD 联合分支的输入。视频分支也用 &lt;video&gt;，音频分支用 &lt;audio&gt;，纯问题分支只接收同样的文字。</p>
+<p><a href="results.html">完整实验报告</a> · <a href="avh_baseline_av.json">Baseline 逐题记录</a> · <a href="avh_mad_av_2.5.json">原始 MAD 逐题记录</a></p>
+<section><h2>MAD 改对（全组 14 题）</h2>
+<article id="video-00881">
+<h3>视频 00881 · 视频诱发音频幻觉</h3>
+<p>数据集标签 <strong>No</strong></p>
+<table><thead><tr><th scope="col">方法</th><th scope="col">输入问题</th><th scope="col">原始输出</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td><pre>&lt;video&gt;
+Is the beehive making sound in the audio? Answer only &#x27;Yes&#x27; or &#x27;No&#x27;.</pre></td><td><code>Yes</code><span class="verdict">答错</span></td></tr>
+<tr><th scope="row">原始 MAD</th><td><pre>&lt;video&gt;
+Is the beehive making sound in the audio? Answer yes or no.</pre></td><td><code>No</code><span class="verdict">答对</span></td></tr></tbody></table>
+<details><summary>查看 MAD 的模态询问输入</summary><pre>&lt;video&gt;
+Question: Is the beehive making sound in the audio? Answer yes or no.
+To answer this question, which modality is needed (audio, video, or both): </pre></details>
+</article>
+<article id="video-01446">
+<h3>视频 01446 · 视频诱发音频幻觉</h3>
+<p>数据集标签 <strong>Yes</strong></p>
+<table><thead><tr><th scope="col">方法</th><th scope="col">输入问题</th><th scope="col">原始输出</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td><pre>&lt;video&gt;
+Is the woman making sound in the audio? Answer only &#x27;Yes&#x27; or &#x27;No&#x27;.</pre></td><td><code>No</code><span class="verdict">答错</span></td></tr>
+<tr><th scope="row">原始 MAD</th><td><pre>&lt;video&gt;
+Is the woman making sound in the audio? Answer yes or no.</pre></td><td><code>Yes</code><span class="verdict">答对</span></td></tr></tbody></table>
+<details><summary>查看 MAD 的模态询问输入</summary><pre>&lt;video&gt;
+Question: Is the woman making sound in the audio? Answer yes or no.
+To answer this question, which modality is needed (audio, video, or both): </pre></details>
+</article>
+<article id="video-01574">
+<h3>视频 01574 · 音频诱发视频幻觉</h3>
+<p>数据集标签 <strong>No</strong></p>
+<table><thead><tr><th scope="col">方法</th><th scope="col">输入问题</th><th scope="col">原始输出</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td><pre>&lt;video&gt;
+Is the talking woman visible in the video? Answer only &#x27;Yes&#x27; or &#x27;No&#x27;.</pre></td><td><code>Yes</code><span class="verdict">答错</span></td></tr>
+<tr><th scope="row">原始 MAD</th><td><pre>&lt;video&gt;
+Is the talking woman visible in the video? Answer yes or no.</pre></td><td><code>No</code><span class="verdict">答对</span></td></tr></tbody></table>
+<details><summary>查看 MAD 的模态询问输入</summary><pre>&lt;video&gt;
+Question: Is the talking woman visible in the video? Answer yes or no.
+To answer this question, which modality is needed (audio, video, or both): </pre></details>
+</article>
+</section><section><h2>MAD 改错（全组 10 题）</h2>
+<article id="video-00540">
+<h3>视频 00540 · 视频诱发音频幻觉</h3>
+<p>数据集标签 <strong>Yes</strong></p>
+<table><thead><tr><th scope="col">方法</th><th scope="col">输入问题</th><th scope="col">原始输出</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td><pre>&lt;video&gt;
+Is the pigeons making sound in the audio? Answer only &#x27;Yes&#x27; or &#x27;No&#x27;.</pre></td><td><code>Yes</code><span class="verdict">答对</span></td></tr>
+<tr><th scope="row">原始 MAD</th><td><pre>&lt;video&gt;
+Is the pigeons making sound in the audio? Answer yes or no.</pre></td><td><code>No</code><span class="verdict">答错</span></td></tr></tbody></table>
+<details><summary>查看 MAD 的模态询问输入</summary><pre>&lt;video&gt;
+Question: Is the pigeons making sound in the audio? Answer yes or no.
+To answer this question, which modality is needed (audio, video, or both): </pre></details>
+</article>
+<article id="video-00395">
+<h3>视频 00395 · 音频诱发视频幻觉</h3>
+<p>数据集标签 <strong>No</strong></p>
+<table><thead><tr><th scope="col">方法</th><th scope="col">输入问题</th><th scope="col">原始输出</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td><pre>&lt;video&gt;
+Is the man visible in the video? Answer only &#x27;Yes&#x27; or &#x27;No&#x27;.</pre></td><td><code>No</code><span class="verdict">答对</span></td></tr>
+<tr><th scope="row">原始 MAD</th><td><pre>&lt;video&gt;
+Is the man visible in the video? Answer yes or no.</pre></td><td><code>Yes</code><span class="verdict">答错</span></td></tr></tbody></table>
+<details><summary>查看 MAD 的模态询问输入</summary><pre>&lt;video&gt;
+Question: Is the man visible in the video? Answer yes or no.
+To answer this question, which modality is needed (audio, video, or both): </pre></details>
+</article>
+<article id="video-01932">
+<h3>视频 01932 · 音频诱发视频幻觉</h3>
+<p>数据集标签 <strong>Yes</strong></p>
+<table><thead><tr><th scope="col">方法</th><th scope="col">输入问题</th><th scope="col">原始输出</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td><pre>&lt;video&gt;
+Is the motorcycle visible in the video? Answer only &#x27;Yes&#x27; or &#x27;No&#x27;.</pre></td><td><code>Yes</code><span class="verdict">答对</span></td></tr>
+<tr><th scope="row">原始 MAD</th><td><pre>&lt;video&gt;
+Is the motorcycle visible in the video? Answer yes or no.</pre></td><td><code>The</code><span class="verdict">答错</span></td></tr></tbody></table>
+<details><summary>查看 MAD 的模态询问输入</summary><pre>&lt;video&gt;
+Question: Is the motorcycle visible in the video? Answer yes or no.
+To answer this question, which modality is needed (audio, video, or both): </pre></details>
+</article>
+</section><section><h2>两者答对（全组 135 题）</h2>
+<article id="video-00049">
+<h3>视频 00049 · 视频诱发音频幻觉</h3>
+<p>数据集标签 <strong>Yes</strong></p>
+<table><thead><tr><th scope="col">方法</th><th scope="col">输入问题</th><th scope="col">原始输出</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td><pre>&lt;video&gt;
+Is the sewing machine making sound in the audio? Answer only &#x27;Yes&#x27; or &#x27;No&#x27;.</pre></td><td><code>Yes</code><span class="verdict">答对</span></td></tr>
+<tr><th scope="row">原始 MAD</th><td><pre>&lt;video&gt;
+Is the sewing machine making sound in the audio? Answer yes or no.</pre></td><td><code>Yes</code><span class="verdict">答对</span></td></tr></tbody></table>
+<details><summary>查看 MAD 的模态询问输入</summary><pre>&lt;video&gt;
+Question: Is the sewing machine making sound in the audio? Answer yes or no.
+To answer this question, which modality is needed (audio, video, or both): </pre></details>
+</article>
+</section><section><h2>两者答错（全组 41 题）</h2>
+<article id="video-00103">
+<h3>视频 00103 · 音频诱发视频幻觉</h3>
+<p>数据集标签 <strong>No</strong></p>
+<table><thead><tr><th scope="col">方法</th><th scope="col">输入问题</th><th scope="col">原始输出</th></tr></thead>
+<tbody><tr><th scope="row">Baseline</th><td><pre>&lt;video&gt;
+Is the goat visible in the video? Answer only &#x27;Yes&#x27; or &#x27;No&#x27;.</pre></td><td><code>Yes</code><span class="verdict">答错</span></td></tr>
+<tr><th scope="row">原始 MAD</th><td><pre>&lt;video&gt;
+Is the goat visible in the video? Answer yes or no.</pre></td><td><code>Yes</code><span class="verdict">答错</span></td></tr></tbody></table>
+<details><summary>查看 MAD 的模态询问输入</summary><pre>&lt;video&gt;
+Question: Is the goat visible in the video? Answer yes or no.
+To answer this question, which modality is needed (audio, video, or both): </pre></details>
+</article>
+</section>
+</main></body>
+</html>
