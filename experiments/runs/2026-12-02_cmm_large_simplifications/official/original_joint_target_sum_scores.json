@@ -1,0 +1,25 @@
+{
+  "input_file": "experiments/runs/2026-12-02_cmm_large_simplifications/official/original_joint_target_sum.jsonl",
+  "overall": {
+    "accuracy": 0.8033333333333333,
+    "correct": 482,
+    "total": 600
+  },
+  "per_subcategory": {
+    "overrely_audio_ignore_visual": {
+      "accuracy": 0.875,
+      "correct": 175,
+      "total": 200
+    },
+    "overrely_language_ignore_visual": {
+      "accuracy": 0.695,
+      "correct": 139,
+      "total": 200
+    },
+    "overrely_visual_ignore_audio": {
+      "accuracy": 0.84,
+      "correct": 168,
+      "total": 200
+    }
+  }
+}

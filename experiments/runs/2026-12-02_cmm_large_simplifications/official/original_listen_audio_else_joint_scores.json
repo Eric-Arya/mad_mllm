@@ -1,0 +1,25 @@
+{
+  "input_file": "experiments/runs/2026-12-02_cmm_large_simplifications/official/original_listen_audio_else_joint.jsonl",
+  "overall": {
+    "accuracy": 0.8033333333333333,
+    "correct": 482,
+    "total": 600
+  },
+  "per_subcategory": {
+    "overrely_audio_ignore_visual": {
+      "accuracy": 0.835,
+      "correct": 167,
+      "total": 200
+    },
+    "overrely_language_ignore_visual": {
+      "accuracy": 0.735,
+      "correct": 147,
+      "total": 200
+    },
+    "overrely_visual_ignore_audio": {
+      "accuracy": 0.84,
+      "correct": 168,
+      "total": 200
+    }
+  }
+}

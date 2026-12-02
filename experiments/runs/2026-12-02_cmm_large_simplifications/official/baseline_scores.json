@@ -1,0 +1,25 @@
+{
+  "input_file": "experiments/runs/2026-12-02_cmm_large_simplifications/official/baseline.jsonl",
+  "overall": {
+    "accuracy": 0.7166666666666667,
+    "correct": 430,
+    "total": 600
+  },
+  "per_subcategory": {
+    "overrely_audio_ignore_visual": {
+      "accuracy": 0.79,
+      "correct": 158,
+      "total": 200
+    },
+    "overrely_language_ignore_visual": {
+      "accuracy": 0.65,
+      "correct": 130,
+      "total": 200
+    },
+    "overrely_visual_ignore_audio": {
+      "accuracy": 0.71,
+      "correct": 142,
+      "total": 200
+    }
+  }
+}

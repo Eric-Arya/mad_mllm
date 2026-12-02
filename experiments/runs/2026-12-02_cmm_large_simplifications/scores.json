@@ -1,0 +1,126 @@
+{
+  "scores": {
+    "600 题合计": {
+      "original_listen_audio_else_joint": {
+        "semantic": 482,
+        "first_step": 480,
+        "n": 600,
+        "ties": 3,
+        "semantic_unclear": 0
+      },
+      "original_joint_target_sum": {
+        "semantic": 482,
+        "first_step": 482,
+        "n": 600,
+        "ties": 0,
+        "semantic_unclear": 0
+      }
+    },
+    "原有 240 题": {
+      "original_listen_audio_else_joint": {
+        "semantic": 198,
+        "first_step": 197,
+        "n": 240,
+        "ties": 1,
+        "semantic_unclear": 0
+      },
+      "original_joint_target_sum": {
+        "semantic": 194,
+        "first_step": 194,
+        "n": 240,
+        "ties": 0,
+        "semantic_unclear": 0
+      }
+    },
+    "新增 360 题": {
+      "original_listen_audio_else_joint": {
+        "semantic": 284,
+        "first_step": 283,
+        "n": 360,
+        "ties": 2,
+        "semantic_unclear": 0
+      },
+      "original_joint_target_sum": {
+        "semantic": 288,
+        "first_step": 288,
+        "n": 360,
+        "ties": 0,
+        "semantic_unclear": 0
+      }
+    },
+    "overrely_audio_ignore_visual": {
+      "original_listen_audio_else_joint": {
+        "semantic": 167,
+        "first_step": 167,
+        "n": 200,
+        "ties": 1,
+        "semantic_unclear": 0
+      },
+      "original_joint_target_sum": {
+        "semantic": 175,
+        "first_step": 175,
+        "n": 200,
+        "ties": 0,
+        "semantic_unclear": 0
+      }
+    },
+    "overrely_language_ignore_visual": {
+      "original_listen_audio_else_joint": {
+        "semantic": 147,
+        "first_step": 145,
+        "n": 200,
+        "ties": 2,
+        "semantic_unclear": 0
+      },
+      "original_joint_target_sum": {
+        "semantic": 139,
+        "first_step": 139,
+        "n": 200,
+        "ties": 0,
+        "semantic_unclear": 0
+      }
+    },
+    "overrely_visual_ignore_audio": {
+      "original_listen_audio_else_joint": {
+        "semantic": 168,
+        "first_step": 168,
+        "n": 200,
+        "ties": 0,
+        "semantic_unclear": 0
+      },
+      "original_joint_target_sum": {
+        "semantic": 168,
+        "first_step": 168,
+        "n": 200,
+        "ties": 0,
+        "semantic_unclear": 0
+      }
+    }
+  },
+  "paired_semantic": {
+    "600 题合计": {
+      "only_single_correct": 20,
+      "only_sum_correct": 20
+    },
+    "原有 240 题": {
+      "only_single_correct": 14,
+      "only_sum_correct": 10
+    },
+    "新增 360 题": {
+      "only_single_correct": 6,
+      "only_sum_correct": 10
+    },
+    "overrely_audio_ignore_visual": {
+      "only_single_correct": 1,
+      "only_sum_correct": 9
+    },
+    "overrely_language_ignore_visual": {
+      "only_single_correct": 10,
+      "only_sum_correct": 2
+    },
+    "overrely_visual_ignore_audio": {
+      "only_single_correct": 9,
+      "only_sum_correct": 9
+    }
+  }
+}
