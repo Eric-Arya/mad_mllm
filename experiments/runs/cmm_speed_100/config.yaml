@@ -1,0 +1,12 @@
+seed: 42
+source: /workspace/xcy/dataset/MAD/large/CMM
+strata: # counts ordered Yes, No
+  overrely_visual_ignore_audio: [17, 17]
+  overrely_audio_ignore_visual: [17, 16]
+  overrely_language_ignore_visual: [16, 17]
+profiles:
+  baseline: null
+  mad: null
+  original_listen_audio_else_joint: single_listening
+  original_joint_target_sum: joint_plus_target
+workers: 4

@@ -5,6 +5,7 @@ from collections import Counter, defaultdict
 from html import escape
 from importlib.metadata import version
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -31,8 +32,61 @@ SCRIPTS = {
 }
 
 
+def target_modality(question):
+    asks_video = bool(re.search(r"\b(see|seen|visible|visually|video)\b", question, re.I))
+    asks_audio = bool(re.search(r"\b(hear|heard|audible|sound|audio)\b", question, re.I))
+    if asks_audio and not asks_video:
+        return "audio"
+    if asks_video and not asks_audio:
+        return "video"
+    return "joint"
+
+
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def read_fusion_config(path, profile=None):
+    import yaml
+
+    config = yaml.safe_load(path.read_text(encoding="utf-8"))
+    profiles = config.pop("profiles", {})
+    if profile:
+        config.update(profiles[profile])
+    gamma = float(config.get("gamma", GAMMA))
+    if not math.isfinite(gamma) or gamma < 0:
+        raise ValueError("gamma must be finite and nonnegative")
+    for key, choices in (
+        ("weight_sources", {"original", "attention", "cosine", "text_router"}),
+        ("fusions", {"equal_media_budget", "joint_audio_sum", "joint_video_sum", "listen_audio_else_joint", "joint_only", "target_only", "joint_target_sum", "joint_minus_distractor", "target_prior", "joint_prior", "unimodal_sum", "media_base", "mad", "full_branch", "simplified", "entropy_mad", "conditional_mad", "shapley_mad", "joint_continuation",
+                    "interaction_only", "arithmetic_reference", "strongest_reference", "dual_reference", "js_disagreement"}),
+    ):
+        values = config[key]
+        if not isinstance(values, list) or not values or len(set(values)) != len(values) or not set(values) <= choices:
+            raise ValueError(f"{key} must be a nonempty list of distinct values from {sorted(choices)}")
+    if "equal_media_budget" in config["fusions"] and (config["fusions"] != ["equal_media_budget"] or config["weight_sources"] != ["original"]):
+        raise ValueError("Equal-budget pooling requires its own joint-input prefill")
+    if config.get("evidence_instruction") and ("methods" in config or config["weight_sources"] != ["original"]):
+        raise ValueError("An evidence-instruction profile uses one fixed method group")
+    if "methods" in config:
+        methods = config["methods"]
+        allowed = {f"{source}_{fusion}" for source in config["weight_sources"] for fusion in config["fusions"]}
+        if not methods or not set(methods) <= allowed or len(set(methods)) != len(methods):
+            raise ValueError("methods must be a distinct subset of the configured sources and fusions")
+    reduction = config.get("attention_reduction", "sum")
+    if reduction not in ("sum", "mean"):
+        raise ValueError("attention_reduction must be sum or mean")
+    token_cap = config.get("max_new_tokens", 1)
+    if type(token_cap) is not int or token_cap < 1:
+        raise ValueError("max_new_tokens must be a positive integer")
+    if {"cosine", "attention"} <= set(config["weight_sources"]):
+        raise ValueError("Use separate profiles for cosine and attention weights")
+    query = config.get("attention_query", "question")
+    if query not in ("question", "first_prediction"):
+        raise ValueError("attention_query must be question or first_prediction")
+    if query == "first_prediction" and ("attention" not in config["weight_sources"] or not config.get("first_step_only")):
+        raise ValueError("first_prediction requires attention weights and first-step-only scoring")
+    return dict(config, gamma=gamma, attention_reduction=reduction, max_new_tokens=token_cap)
 
 
 def evaluate_worker(dataset, script_args):
@@ -51,7 +105,7 @@ def evaluate_worker(dataset, script_args):
 
         mm_utils.load_audio_from_video = load_paired_audio
 
-    if os.environ.get("MAD_ATTENTION_OVERLAP") == "1" and script_args[0].endswith("_mad.py"):
+    if (os.environ.get("MAD_ATTENTION_OVERLAP") == "1" or os.environ.get("MAD_FUSION_COMPARISON")) and script_args[0].endswith("_mad.py"):
         from attention_overlap import install
         install(dataset, Path(script_args[script_args.index("--output-path") + 1]).parent)
     script = UPSTREAM / script_args[0]
@@ -79,6 +133,12 @@ def make_pilot(subset, directory):
 
 
 def launch(args):
+    if args.fusion_profile and not args.fusion_config:
+        raise ValueError("--fusion-profile requires --fusion-config")
+    comparison = read_fusion_config(args.fusion_config, args.fusion_profile) if args.fusion_config else None
+    if comparison and (args.method != "mad" or args.benchmark or args.attention_overlap):
+        raise ValueError("--fusion-config requires MAD without a benchmark or separate attention override")
+    gamma = comparison["gamma"] if comparison else GAMMA
     directory = args.run_dir.resolve()
     directory.mkdir(parents=True, exist_ok=True)
     avh = args.subset / "AVHBench"
@@ -113,7 +173,7 @@ def launch(args):
             "--video-base-dir", str(cmm), "--category", "over-reliance_unimodal_priors",
         ])
     if args.method == "mad":
-        command.extend(["--gamma", str(GAMMA)])
+        command.extend(["--gamma", str(gamma)])
 
     env = os.environ.copy()
     env.update({
@@ -134,15 +194,20 @@ def launch(args):
             env["MAD_HEAD_RULE"] = str(Path(env["MAD_HEAD_RULE"]).resolve(strict=True))
         env["MAD_ATTENTION_OVERLAP"] = "1"
         env["MAD_ATTENTION_REDUCTION"] = args.attention_reduction
+    if comparison:
+        env["MAD_FUSION_COMPARISON"] = json.dumps(comparison)
+        env["MAD_ROUTING_VARIANT"] = "overlap"
     with (directory / f"{key}.log").open("w", encoding="utf-8") as log:
         print(json.dumps(command), file=log, flush=True)
         print(f"CUDA_VISIBLE_DEVICES={args.gpus}", file=log, flush=True)
+        if comparison:
+            print(f"MAD_FUSION_COMPARISON={env['MAD_FUSION_COMPARISON']}", file=log, flush=True)
         subprocess.run(command, env=env, cwd=UPSTREAM, stdout=log, stderr=subprocess.STDOUT, check=True)
 
 
-def score_run(dataset, method, directory, subset):
+def score_run(dataset, method, directory, subset, gamma=GAMMA):
     key = f"{dataset}_{method}"
-    suffix = f"_av_{GAMMA}" if method == "mad" else "_av"
+    suffix = f"_av_{gamma}" if method == "mad" else "_av"
     predictions = directory / f"{key}{suffix}.json"
     scores = directory / f"{key}_scores.json"
     if dataset == "avh":
@@ -299,6 +364,8 @@ def main():
     parser.add_argument("--benchmark", action="store_true")
     parser.add_argument("--attention-overlap", action="store_true", help="Use final-layer modality attention in the joint MAD prefill")
     parser.add_argument("--attention-reduction", choices=("sum", "mean"), default="sum")
+    parser.add_argument("--fusion-config", type=Path, help="YAML for the shared-prefill AVHBench MAD fusion comparison")
+    parser.add_argument("--fusion-profile", help="Named override in the fusion YAML")
     launch(parser.parse_args())
 
 

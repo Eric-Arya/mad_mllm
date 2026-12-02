@@ -1,0 +1,18 @@
+model: /workspace/models/Qwen2.5-Omni-7B
+revision: ae9e1690543ffd5c0221dc27f79834d0294cba00
+frames: 8
+gamma: 2.5
+max_new_tokens: 64
+cmm_native_max_new_tokens: 1
+methods: [baseline, mad, single, sum]
+seed: 42
+gpus: [0, 1]
+attention_backend: sdpa
+packages:
+  torch: "2.6.0+cu124"
+  transformers: "4.55.0"
+  qwen-omni-utils: "0.0.9"
+  torchvision: "0.21.0"
+  decord: "0.6.0"
+  librosa: "0.11.0"
+  accelerate: "1.16.0"

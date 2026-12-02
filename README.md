@@ -41,3 +41,35 @@ python experiments/run_small_eval.py --dataset avh --method mad \
   --model /workspace/models/VideoLLaMA2.1-7B-AV --subset /workspace/xcy/dataset/MAD/small \
   --run-dir experiments/runs/new_small --gpus 0,1
 ```
+
+## 单分支与双分支简化
+
+单分支在听觉题只使用音频，其余题使用完整音视频。双分支把完整音视频的 logits 与目标模态的 logits 等权相加。两个模型共用题面关键词规则。
+
+### VideoLLaMA2.1-7B-AV
+
+`two_simplifications` 在同一批题上评测两种方法。使用 `single_listening` 或 `joint_plus_target` 可分别运行。以下命令跑 AVHBench 开发集。将 `small` 换成 `routing_holdout` 可跑验证集。用 `--dataset cmm --subset /workspace/xcy/dataset/MAD/large` 可跑 CMM 600 题。每次指定独立的输出目录，GPU 编号按空闲设备填写。
+
+```bash
+python experiments/run_small_eval.py --dataset avh --method mad \
+  --subset /workspace/xcy/dataset/MAD/small --gpus 0,1 \
+  --fusion-config experiments/mad_fusion.yaml --fusion-profile two_simplifications \
+  --run-dir experiments/runs/videollama_simplifications/dev
+```
+
+AVHBench 的 `prediction` 字段和 CMM 的 `pred` 字段保存两种方法的完整回答及首步 Yes/No logits。CMM 原评分使用上游评分脚本，分别取 `answers` 中的 `original_listen_audio_else_joint` 和 `original_joint_target_sum`。
+
+### Qwen2.5-Omni-7B
+
+按[配置](experiments/runs/qwen25_omni_7b/config.yaml)准备权重与依赖。以下以 GPU 0、1 空闲为例。两路分别处理偶数和奇数索引，`accuracy` 合并评测 AVHBench 400 题和 CMM 600 题。计时也可在相同设置下补跑，每种方法在同一批 CMM 100 题上独立计时。
+
+```bash
+python experiments/cmm_speed.py experiments/runs/cmm_speed_100
+for phase in accuracy speed; do
+  CUDA_VISIBLE_DEVICES=0 python experiments/qwen_omni_eval.py "$phase" --rank 0 &
+  rank0_pid=$!
+  CUDA_VISIBLE_DEVICES=1 python experiments/qwen_omni_eval.py "$phase" --rank 1
+  wait "$rank0_pid"
+done
+python experiments/qwen_omni_eval.py report
+```

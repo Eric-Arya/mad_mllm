@@ -1,0 +1,235 @@
+gamma: 2.5
+attention_reduction: sum
+weight_sources: [original, attention]
+fusions: [mad, full_branch, simplified]
+max_new_tokens: 1
+profiles:
+  original_64:
+    weight_sources: [original]
+    fusions: [mad, full_branch]
+    max_new_tokens: 64
+  original_first_step:
+    weight_sources: [original]
+    fusions: [mad, full_branch]
+    first_step_binary_scores: true
+  original_mad_64:
+    weight_sources: [original]
+    fusions: [mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  full_branch_64:
+    weight_sources: [original]
+    fusions: [full_branch]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  mean_attention_baseline_64:
+    attention_reduction: mean
+    weight_sources: [attention]
+    fusions: [mad]
+    max_new_tokens: 64
+    include_baseline: true
+    first_step_binary_scores: true
+  token_attention_first_step:
+    attention_reduction: mean
+    weight_sources: [attention]
+    fusions: [mad]
+    attention_query: first_prediction
+    first_step_only: true
+  candidate_screen:
+    weight_sources: [original]
+    fusions: [entropy_mad, conditional_mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  entropy_candidate:
+    weight_sources: [original]
+    fusions: [entropy_mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  conditional_candidate:
+    weight_sources: [original]
+    fusions: [conditional_mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  entropy_cmm:
+    weight_sources: [original]
+    fusions: [mad, entropy_mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  conditional_cmm:
+    weight_sources: [original]
+    fusions: [mad, conditional_mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  cosine_candidate:
+    weight_sources: [cosine]
+    fusions: [mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  cosine_cmm:
+    weight_sources: [original, cosine]
+    fusions: [mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  cosine_text_screen:
+    weight_sources: [cosine, text_router]
+    fusions: [mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  text_candidate:
+    weight_sources: [text_router]
+    fusions: [mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  text_cmm:
+    weight_sources: [original, text_router]
+    fusions: [mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  cosine_text_cmm:
+    weight_sources: [original, cosine, text_router]
+    fusions: [mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  first_pair_cmm:
+    weight_sources: [original]
+    fusions: [mad, entropy_mad, conditional_mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  second_candidate_screen:
+    weight_sources: [original, cosine, text_router]
+    fusions: [mad, shapley_mad, joint_continuation]
+    methods: [original_mad, cosine_mad, text_router_mad, original_shapley_mad, original_joint_continuation]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+  binary_screen:
+    weight_sources: [original, cosine, text_router]
+    fusions: [mad, entropy_mad, conditional_mad, shapley_mad, joint_continuation]
+    methods: [original_mad, original_entropy_mad, original_conditional_mad, cosine_mad, text_router_mad, original_shapley_mad, original_joint_continuation]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  binary_holdout:
+    weight_sources: [original, text_router]
+    fusions: [entropy_mad, shapley_mad, mad]
+    methods: [original_entropy_mad, original_shapley_mad, text_router_mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  binary_cmm_finalists:
+    weight_sources: [original, text_router]
+    fusions: [mad, joint_continuation]
+    methods: [original_mad, original_joint_continuation, text_router_mad]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  formula_screen:
+    weight_sources: [original]
+    fusions: [interaction_only, arithmetic_reference, js_disagreement]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  formula_cmm:
+    weight_sources: [original]
+    fusions: [mad, arithmetic_reference]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  formula_refined:
+    weight_sources: [original]
+    fusions: [strongest_reference, dual_reference]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  refined_cmm:
+    weight_sources: [original]
+    fusions: [mad, strongest_reference]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  simple_ablation:
+    weight_sources: [original]
+    fusions: [media_base, simplified]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  lean_branch_screen:
+    weight_sources: [original]
+    fusions: [joint_only, target_only, joint_target_sum, joint_minus_distractor, target_prior, joint_prior, unimodal_sum]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+    record_branch_tokens: true
+  lean_evidence_screen:
+    evidence_instruction: &direct_evidence "Answer Yes only if you can directly see or hear the evidence asked about. Otherwise answer No."
+    weight_sources: [original]
+    fusions: [joint_only, target_only, joint_target_sum]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  lean_branch_val:
+    record_branch_tokens: true
+    weight_sources: [original]
+    fusions: [listen_audio_else_joint, target_only, joint_target_sum, joint_minus_distractor, target_prior, joint_prior]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  lean_evidence_val:
+    evidence_instruction: *direct_evidence
+    weight_sources: [original]
+    fusions: [target_only, joint_target_sum, listen_audio_else_joint]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  lean_branch_finalists:
+    record_branch_tokens: true
+    weight_sources: [original]
+    fusions: [listen_audio_else_joint, joint_target_sum, joint_minus_distractor]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  single_channel_instruction:
+    weight_sources: [original]
+    instruction_name: channel
+    evidence_instruction: "Judge sounds only by what you hear, and judge visible objects or events only by what you see."
+    fusions: [joint_only]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  lean_evidence_finalists:
+    evidence_instruction: *direct_evidence
+    weight_sources: [original]
+    fusions: [target_only, joint_target_sum]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  fixed_pair_screen:
+    weight_sources: [original]
+    fusions: [joint_audio_sum, joint_video_sum]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  fixed_audio_pair: &fixed_decode
+    weight_sources: [original]
+    fusions: [joint_audio_sum]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  equal_media_budget:
+    weight_sources: [original]
+    fusions: [equal_media_budget]
+    max_new_tokens: 64
+    first_step_binary_scores: true
+    stop_on_binary: true
+  single_listening:
+    <<: *fixed_decode
+    fusions: [listen_audio_else_joint]
+  single_grounded_target:
+    <<: *fixed_decode
+    fusions: [target_only]
+    evidence_instruction: *direct_evidence
+  joint_plus_target:
+    <<: *fixed_decode
+    fusions: [joint_target_sum]
+  two_simplifications:
+    <<: *fixed_decode
+    fusions: [listen_audio_else_joint, joint_target_sum]
